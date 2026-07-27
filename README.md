@@ -1,5 +1,5 @@
 # Muhammad Ahmad
-**AI Engineer · building reliable AI agents // AI workers**
+**Applied AI · building reliable AI agents // AI workers**
 
 I build agentic systems that go beyond impressive demos: tool-calling, retrieval, streaming UX, voice interfaces, and service boundaries that hold up in production.
 
