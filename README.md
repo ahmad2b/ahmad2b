@@ -1,20 +1,26 @@
 # Muhammad Ahmad
-**Applied AI · building reliable AI agents // AI workers**
+**Applied AI · Building AI systems that do real work.**
 
-I build agentic systems that go beyond impressive demos: tool-calling, retrieval, streaming UX, voice interfaces, and service boundaries that hold up in production.
+AI becomes much more interesting when it can do the work, not just help you do it.
 
-My current focus is **agent reliability**: making AI agents easier to operate, measure, debug, and trust when they hit real users, real tools, and real workflows.
+The hard part is everything around the model: understanding context, using tools, working across systems, reasoning through ambiguity, taking action, recovering from failure, and reliably finishing meaningful work.
 
-## What I build today
+That is what I build around.
 
-  * LangGraph and OpenAI Agents SDK
-  * RAG pipelines with Postgres, pgvector, hybrid search, and evaluation
-  * Streaming agent interfaces with FastAPI, Next.js, and the Vercel AI SDK
-  * Voice AI agents with LiveKit and real-time orchestration
+## What I work on
+
+  * **AI agents and workers** with LangGraph and OpenAI Agents SDK
+  * **Reliable agent systems** with evals, guardrails, observability, durable execution, and human approval
+  * **Knowledge systems** with Postgres, pgvector, hybrid search, and retrieval
+  * **Agent interfaces** with Next.js, FastAPI, Vercel AI SDK, and streaming UX
+  * **Voice agents** with LiveKit and real-time orchestration
+  * **Production systems** where agents interact with real tools, data, and workflows
   
-## What I'm focused on now
+## What I care about
   
-Taking those agents from demo to dependable: evals, guardrails, durable execution, observability, and human-in-the-loop on the actions that touch real data or money.
+Moving AI from impressive demos to dependable systems.
+
+A useful agent is not one that appears autonomous. It is one with clear boundaries, the right tools, measurable quality, reliable execution, and enough visibility to understand what happened when something goes wrong.
 
 ## Recent Work
 - Contributed to **LangGraph Open Canvas**
@@ -29,20 +35,21 @@ Taking those agents from demo to dependable: evals, guardrails, durable executio
 
 ## Current direction
 
-AI agents are becoming digital workers, but the useful version is not magic autonomy. It is scoped tools, measured quality, reliable execution, approval gates where they
-matter, and systems a team can replay and debug after something goes wrong. That is the layer I care about building.  
+The next step is not simply making agents more capable.
+
+It is making them capable of owning well-defined pieces of work.
+
+That means better context, better tool use, better memory, better evaluation, better execution, and better interfaces between agents and the systems they operate.
 
 ## Tech stack
 
-Paperclip · LangGraph · OpenAI Agents SDK · Vercel AI SDK · RAG · pgvector · Python · FastAPI · SQLModel · PostgreSQL · Next.js · TypeScript · React · Docker
+`Paperclip` · `LangGraph` · `OpenAI Agents SDK` · `Vercel AI SDK` · `RAG` · `pgvector` · `Python` · `FastAPI` · `SQLModel` · `PostgreSQL` · `Next.js` · `TypeScript` · `React` · `Docker`
   
-## Contact
+## Find me
 
-Open to selected freelance and consulting work around reliable AI agents, AI workers, and agentic product systems.
-
-📧 ahmadshaukat_4@outlook.com  
-💼 [LinkedIn](https://linkedin.com/in/ahmad2b)  
-🐦 [X/Twitter](https://x.com/mahmad2b)
+ - ahmadshaukat_4@outlook.com  
+ - [linkedin.com/in/ahmad2b](https://linkedin.com/in/ahmad2b)  
+ - [x.com/mahmad2b](https://x.com/mahmad2b)
 
 ##
 
