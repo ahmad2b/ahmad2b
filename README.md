@@ -29,11 +29,10 @@ Where this leads is AI workers: an agent that takes over one job in your busines
 
 ## Stack
 
-<img src="https://cdn.simpleicons.org/langgraph" height="16" alt="" />&nbsp;LangGraph &nbsp;&nbsp; OpenAI&nbsp;Agents&nbsp;SDK &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/modelcontextprotocol/000/fff" height="16" alt="" />&nbsp;MCP &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/python" height="16" alt="" />&nbsp;Python &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/typescript" height="16" alt="" />&nbsp;TypeScript &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/fastapi" height="16" alt="" />&nbsp;FastAPI<br>
-<img src="https://cdn.simpleicons.org/postgresql" height="16" alt="" />&nbsp;PostgreSQL &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/nextdotjs/000/fff" height="16" alt="" />&nbsp;Next.js &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/react" height="16" alt="" />&nbsp;React &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/livekit/000/fff" height="16" alt="" />&nbsp;LiveKit &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/docker" height="16" alt="" />&nbsp;Docker
+Python · TypeScript · LangGraph · OpenAI Agents SDK · MCP · FastAPI · PostgreSQL · Next.js · React · LiveKit · Docker
 
 ## Contact
 
 If you're working on any of this, I'd like to hear about it.
 
-<img src="assets/email.svg" height="16" alt="" />&nbsp;&nbsp;<a href="mailto:ahmadshaukat_4@outlook.com">ahmadshaukat_4@outlook.com</a> &nbsp;&nbsp;·&nbsp;&nbsp; <img src="assets/linkedin.svg" height="16" alt="" />&nbsp;&nbsp;<a href="https://linkedin.com/in/ahmad2b">LinkedIn</a> &nbsp;&nbsp;·&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/x/000/fff" height="16" alt="" />&nbsp;&nbsp;<a href="https://x.com/mahmad2b">X</a>
+ahmadshaukat_4@outlook.com · [LinkedIn](https://linkedin.com/in/ahmad2b) · [X](https://x.com/mahmad2b)
