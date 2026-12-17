@@ -2,7 +2,7 @@
 
 Harnesses and evals for AI agents. Shipped MCP apps to the ChatGPT and Claude directories.
 
-I build the harness and the evals around an AI agent, so it can take on long, multi-step work and you can check the result in your own system instead of trusting what it says. Where this leads is AI workers: an agent that takes over one job in your business, with only the access that job needs and work your team can check.
+I build the harness and the evals around an AI agent, so it can take on long, multi-step work and you can check the result in your own system instead of trusting what it says.
 
 ## What I work on
 
@@ -10,6 +10,8 @@ I build the harness and the evals around an AI agent, so it can take on long, mu
 - **Evals:** task-based suites that grade the finished work against source data, on every change
 - **MCP apps** for ChatGPT and Claude, including bringing an existing LangGraph agent in without a rewrite
 - **Fixing agents** that loop, stall or repeat actions
+
+Where this leads is AI workers: an agent that takes over one job in your business, with only the access that job needs and work your team can check.
 
 ## Recent
 
